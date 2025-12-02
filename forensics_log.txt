@@ -1,0 +1,33 @@
+2025-12-02 16:43:54,564 | INFO | MLForensics | getBranch | START: getBranch. Input path: /Users/some_repo/path/to/check
+2025-12-02 16:43:54,564 | INFO | MLForensics | getBranch | EXIT: getBranch. Final branch name: master
+2025-12-02 16:43:54,564 | INFO | MLForensics | cloneRepo | EXTERNAL: Attempting Git clone. Command: git clone https://nonexistent/repo ./temp_repo_dir
+2025-12-02 16:43:54,655 | ERROR | MLForensics | cloneRepo | EXTERNAL FAILURE: Skipping repo. Error code: 128. Repo: https://nonexistent/repo
+2025-12-02 16:43:54,655 | INFO | MLForensics | reportProp | START: reportProp generation. Input file: PROPORTION_MODELZOO.csv
+2025-12-02 16:43:54,663 | DEBUG | MLForensics | reportProp | COMPUTATION: Processing category DATA_LOAD_COUNT. Data points found: 2
+2025-12-02 16:43:54,663 | DEBUG | MLForensics | reportProp | COMPUTATION: Processing category MODEL_LOAD_COUNT. Data points found: 2
+2025-12-02 16:43:54,663 | DEBUG | MLForensics | reportProp | COMPUTATION: Processing category DATA_DOWNLOAD_COUNT. Data points found: 0
+2025-12-02 16:43:54,664 | DEBUG | MLForensics | reportProp | COMPUTATION: Processing category Ellipsis. Data points found: 0
+2025-12-02 16:43:54,664 | INFO | MLForensics | reportProp | EXIT: reportProp finished.
+2025-12-02 16:43:54,664 | INFO | MLForensics | reportProportion | START: Proportional density report. Input: PROPORTION_MODELZOO.csv, Output: FINAL_DENSITY_OUTPUT.csv
+2025-12-02 16:43:54,665 | INFO | MLForensics | reportProportion | STATE: Identified 2 unique repositories to process.
+2025-12-02 16:43:54,665 | DEBUG | MLForensics | reportProportion | LOOP: Starting processing for repository: repo/path/1
+2025-12-02 16:43:54,667 | DEBUG | MLForensics | reportProportion | CALC: Repo: repo/path/1... Field: DATA_LOAD_COUNT, Density: 1.000000
+2025-12-02 16:43:54,667 | DEBUG | MLForensics | reportProportion | CALC: Repo: repo/path/1... Field: MODEL_LOAD_COUNT, Density: 0.000000
+2025-12-02 16:43:54,668 | DEBUG | MLForensics | reportProportion | CALC: Repo: repo/path/1... Field: DATA_DOWNLOAD_COUNT, Density: 0.000000
+2025-12-02 16:43:54,668 | DEBUG | MLForensics | reportProportion | CALC: Repo: repo/path/1... Field: MODEL_LABEL_COUNT, Density: 0.000000
+2025-12-02 16:43:54,668 | DEBUG | MLForensics | reportProportion | CALC: Repo: repo/path/1... Field: MODEL_OUTPUT_COUNT, Density: 0.000000
+2025-12-02 16:43:54,668 | DEBUG | MLForensics | reportProportion | CALC: Repo: repo/path/1... Field: DATA_PIPELINE_COUNT, Density: 0.000000
+2025-12-02 16:43:54,668 | DEBUG | MLForensics | reportProportion | CALC: Repo: repo/path/1... Field: ENVIRONMENT_COUNT, Density: 0.000000
+2025-12-02 16:43:54,668 | DEBUG | MLForensics | reportProportion | CALC: Repo: repo/path/1... Field: STATE_OBSERVE_COUNT, Density: 0.000000
+2025-12-02 16:43:54,669 | DEBUG | MLForensics | reportProportion | CALC: Repo: repo/path/1... Field: TOTAL_EVENT_COUNT, Density: 0.000000
+2025-12-02 16:43:54,669 | DEBUG | MLForensics | reportProportion | LOOP: Starting processing for repository: repo/path/2
+2025-12-02 16:43:54,669 | DEBUG | MLForensics | reportProportion | CALC: Repo: repo/path/2... Field: DATA_LOAD_COUNT, Density: 0.000000
+2025-12-02 16:43:54,669 | DEBUG | MLForensics | reportProportion | CALC: Repo: repo/path/2... Field: MODEL_LOAD_COUNT, Density: 0.666667
+2025-12-02 16:43:54,669 | DEBUG | MLForensics | reportProportion | CALC: Repo: repo/path/2... Field: DATA_DOWNLOAD_COUNT, Density: 0.000000
+2025-12-02 16:43:54,670 | DEBUG | MLForensics | reportProportion | CALC: Repo: repo/path/2... Field: MODEL_LABEL_COUNT, Density: 0.000000
+2025-12-02 16:43:54,670 | DEBUG | MLForensics | reportProportion | CALC: Repo: repo/path/2... Field: MODEL_OUTPUT_COUNT, Density: 0.000000
+2025-12-02 16:43:54,670 | DEBUG | MLForensics | reportProportion | CALC: Repo: repo/path/2... Field: DATA_PIPELINE_COUNT, Density: 0.000000
+2025-12-02 16:43:54,670 | DEBUG | MLForensics | reportProportion | CALC: Repo: repo/path/2... Field: ENVIRONMENT_COUNT, Density: 0.000000
+2025-12-02 16:43:54,670 | DEBUG | MLForensics | reportProportion | CALC: Repo: repo/path/2... Field: STATE_OBSERVE_COUNT, Density: 0.000000
+2025-12-02 16:43:54,670 | DEBUG | MLForensics | reportProportion | CALC: Repo: repo/path/2... Field: TOTAL_EVENT_COUNT, Density: 0.000000
+2025-12-02 16:43:54,670 | INFO | MLForensics | reportProportion | EXIT: Report finished. Writing final DataFrame to FINAL_DENSITY_OUTPUT.csv
